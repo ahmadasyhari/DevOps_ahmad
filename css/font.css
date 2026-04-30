@@ -1,0 +1,10 @@
+/* font.css - Custom font styles */
+
+/* Example: Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+/* Add more font-related styles below as needed */
